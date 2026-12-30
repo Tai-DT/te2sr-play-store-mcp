@@ -3,6 +3,8 @@
 [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=TE2SR&connectorUrl=https%3A%2F%2Fte2sr.com%2Fmcp)
 [![MCP Server Docs](https://img.shields.io/badge/Docs-te2sr.com%2Ftools%2Fmcp--server-2563EB?style=for-the-badge)](https://te2sr.com/tools/mcp-server)
 [![License: MIT](https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge)](LICENSE)
+[![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-com.te2sr%2Fplay--store--release-111827?style=for-the-badge)](https://registry.modelcontextprotocol.io/v0/servers?search=com.te2sr/play-store-release)
+[![skills.sh](https://img.shields.io/badge/skills.sh-te2sr--store--release-0EA5E9?style=for-the-badge)](https://www.skills.sh/Tai-DT/te2sr-play-store-mcp/te2sr-store-release)
 
 Public, read-only **Streamable HTTP Model Context Protocol (MCP)** server and Agent Skill for Android, Flutter, React Native, and iOS developers preparing Google Play Console and Apple App Store Connect releases.
 
