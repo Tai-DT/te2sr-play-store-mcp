@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.te2sr/play-store-release",
+  "title": "TE2SR Play Store & App Store Release",
+  "description": "Free read-only MCP for Google Play 12x14 closed testing, 2027 foldable screenshots & questionnaire linting.",
+  "websiteUrl": "https://te2sr.com/tools/mcp-server",
+  "repository": {
+    "url": "https://github.com/Tai-DT/te2sr-play-store-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://te2sr.com/mcp"
+    }
+  ]
+}
